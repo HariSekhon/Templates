@@ -1,0 +1,28 @@
+<!--
+
+  Author: Hari Sekhon
+  Date: 2026-12-30 06:15:53 +0800 (Wed, 30 Dec 2026)
+
+  vim:ts=4:sts=4:sw=4:et
+
+  https///github.com/HariSekhon/Templates
+
+  License: see accompanying Hari Sekhon LICENSE file
+
+  If you're using my code you're welcome to connect with me on LinkedIn and optionally send me feedback
+
+  https://www.linkedin.com/in/HariSekhon
+
+-->
+
+<!-- Web Location File: put this in macOS Dock Apps folder to create a web app link
+     that opens in the default browser -->
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>URL</key>
+    <string>https://example.com</string>
+</dict>
+</plist>
